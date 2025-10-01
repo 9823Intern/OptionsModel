@@ -1,0 +1,121 @@
+1.1. Core Market Data (Baseline Features)
+
+Option Chain Data
+
+Strike prices, maturities, bid-ask spreads, open interest, volume
+
+Current market IV surface (smile/skew/term structure)
+
+Underlying Asset Data
+
+Spot price
+
+Historical realized volatility (close-to-close, Parkinson, Garman-Klass, etc.)
+
+Intraday volatility measures (e.g., 1-min/5-min realized vol)
+
+Returns and return distributions (skewness, kurtosis)
+
+Order Book / Microstructure
+
+Depth of book, order imbalances, hidden liquidity
+
+Spread dynamics (narrowing/widening around events)
+
+2. Derivatives & Flow Data
+
+Skew Metrics
+
+25-delta risk reversals, butterfly spreads
+
+Term Structure
+
+Short-term vs long-term IV spreads
+
+Cross-Asset Volatility
+
+VIX / sectoral vol indices (e.g., VXN for NASDAQ)
+
+Correlation surfaces between related assets
+
+Dealer Gamma Exposure
+
+Estimate of how market makers are hedging
+
+Options Flow
+
+Unusual activity, large trades, put-call ratios
+
+3. Macro & Event-Based Signals
+
+Economic Releases
+
+CPI, unemployment, Fed decisions, earnings calls
+
+Event Flags
+
+Earnings dates, dividends, macro announcements
+
+Macro Volatility Indicators
+
+Treasury vol (MOVE index)
+
+FX vol (CVIX, etc.)
+
+Credit spreads (CDX, HY index)
+
+4. Alternative / Exogenous Data
+
+News Sentiment
+
+NLP features from financial news and analyst reports
+
+Social Media / Retail Flow
+
+WallStreetBets activity, Twitter/X sentiment
+
+Fund Flows
+
+ETF inflows/outflows tied to the underlying
+
+Institutional Positioning
+
+CFTC COT reports, 13F filings (lagged but informative)
+
+5. Derived Statistical Features
+
+Volatility Forecast Models
+
+GARCH family (GARCH, EGARCH, GJR-GARCH)
+
+Stochastic volatility estimates (Heston-style calibration)
+
+Vol-of-Vol
+
+Higher-order volatility forecasts
+
+PCA Factors
+
+Reduce dimensionality across vol surfaces of similar assets
+
+Regime Indicators
+
+Hidden Markov Models (HMMs) for volatility regimes
+
+Jumps & Tails
+
+Realized jump variation from high-frequency data
+
+6. Market Microstructure + Latent Features
+
+Liquidity Measures
+
+Amihud illiquidity, Kyle’s lambda
+
+Imbalances
+
+Net dealer inventory / client flow imbalance (proxy’d from volume/open interest shifts)
+
+Cross-Sectional Signals
+
+Peer IV (similar tickers, sector ETFs)
